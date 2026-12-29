@@ -23,7 +23,7 @@ wrapper {
 
 ext {
     orient = '3.2.58'
-    dropwizard = '5.0.2'
+    dropwizard = '5.0.3'
 }
 
 repositories { mavenLocal(); mavenCentral() }
